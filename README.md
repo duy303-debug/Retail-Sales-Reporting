@@ -21,9 +21,7 @@ An interactive Excel dashboard that summarizes one year of retail sales (2024). 
 | Slicers | Interactive filtering |
 | GETPIVOTDATA | Linking KPI cards to PivotTables |
 
-## Dataset
-
-Source: *[ghi nguồn dataset hoặc link tại đây]*
+## Dataset  
 
 The `Sales` sheet contains **3,000 orders** (2024-01-01 to 2024-12-30) in an Excel Table named `Data`.
 
@@ -67,7 +65,6 @@ The dashboard has five KPI cards (Total Sale, Profit, Quantity, Orders, Profit M
 - Revenue by Store
 - Revenue by City
 
-<img width="1547" height="947" alt="image" src="https://github.com/user-attachments/assets/15f7a690-ce7d-4d7a-ba96-19fbc9d29bf2" />
 
 ![Sales Performance Dashboard](images/dashboard.png)
 
