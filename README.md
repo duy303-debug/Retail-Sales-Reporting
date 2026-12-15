@@ -67,7 +67,9 @@ The dashboard has five KPI cards (Total Sale, Profit, Quantity, Orders, Profit M
 - Revenue by Store
 - Revenue by City
 
-<img width="1547" height="947" alt="image" src="https://github.com/user-attachments/assets/f63db2b5-c96d-49b7-8929-cfe4044bbc41" />
+<img width="1547" height="947" alt="image" src="https://github.com/user-attachments/assets/15f7a690-ce7d-4d7a-ba96-19fbc9d29bf2" />
+
+![Sales Performance Dashboard](images/dashboard.png)
 
 ## Key Findings
 
